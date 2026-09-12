@@ -4,3 +4,4 @@ Note: performance implications
 Clean up helper
 Add comment
 Idea: caching layer
+Check documentation
